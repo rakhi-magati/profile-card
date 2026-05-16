@@ -66,7 +66,7 @@ function UserProfileCard({ userId }) {
       <button onClick={handleFollow}>
         {isFollowing ? "Following" : "Follow"}
       </button>
-     <button onClick={() => setChat(!chat)}> {chat ? "Chat" : "Chat with me"} </button>
+      <button onClick={() => setChat(!chat)}> {chat ? "Chat" : "Chat with me"} </button>
     </div>
   );
 }
